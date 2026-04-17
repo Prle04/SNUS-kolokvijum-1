@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report>
+  <GeneratedAt>2026-04-16 00:39:53</GeneratedAt>
+  <ExecutedJobsByType>
+    <JobType Type="Prime" Count="34" />
+    <JobType Type="IO" Count="13" />
+  </ExecutedJobsByType>
+  <AverageExecutionTimeByType>
+    <JobType Type="Prime" AverageMilliseconds="5.202764705882354" />
+    <JobType Type="IO" AverageMilliseconds="1161.1004923076923" />
+  </AverageExecutionTimeByType>
+  <FailedJobsByType>
+    <JobType Type="Prime" Count="43" />
+    <JobType Type="IO" Count="120" />
+  </FailedJobsByType>
+</Report>

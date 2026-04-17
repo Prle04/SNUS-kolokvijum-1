@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SNUS_Luka_Prlincevic_SV36_2023/1.0.0": {
+        "runtime": {
+          "SNUS_Luka_Prlincevic_SV36_2023.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SNUS_Luka_Prlincevic_SV36_2023/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
