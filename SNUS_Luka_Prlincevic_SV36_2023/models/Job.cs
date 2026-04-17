@@ -21,5 +21,19 @@ namespace SNUS_Luka_Prlincevic_SV36_2023.models
 
         //Koji je pokusaj po redu
         public int RetryCount { get; set; }
+        
+        public Job Clone()
+        {
+            return new Job
+            {
+                Id = this.Id,
+                Type = this.Type,
+                Payload = this.Payload,
+                Priority = this.Priority,
+                SubmittedAt = this.SubmittedAt,
+                AttemptStartedAt = this.AttemptStartedAt,
+                RetryCount = this.RetryCount
+            };
+        }
     }
 }

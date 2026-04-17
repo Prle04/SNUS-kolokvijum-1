@@ -81,7 +81,7 @@ public class ProcessingSystem
     public Job? GetJob(Guid id)
     {
         _allJobs.TryGetValue(id, out var job);
-        return job;
+        return job?.Clone();
     }
     public IEnumerable<Job> GetTopJobs(int n)
     {
